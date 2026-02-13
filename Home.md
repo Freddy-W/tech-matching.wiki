@@ -30,10 +30,8 @@ Naming
 3. Gebruik maken van ; na elke regel.
 4. Comments gebruiken om de code uit te leggen.
 
-### Structure
-1. 
+## Algemeen
 
-Vuex Store Style Guide
 Naming Convention
 1. Write words in camel case, e.g. myVariable, myFunction.
 2. Write meaningful and descriptive names, e.g. getProductList,
