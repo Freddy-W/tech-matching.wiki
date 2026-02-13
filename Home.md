@@ -25,4 +25,5 @@ Ons doel voor dit vak is om een matching website te maken.
 2. Logische en duidelijke namen gebruiken.
 3. Gebruik maken van ; na elke regel.
 4. Comments gebruiken om de code uit te leggen.
-5. Branches per functie/onderdeel
+5. Branches per functie/onderdeel.
+6. Dubbele code verwijderen.
