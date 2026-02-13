@@ -5,36 +5,21 @@ Ons doel voor dit vak is om een matching website te maken.
 ## HTML Style Guide
 
 Naming
-1. Write custom HTML tag names in Camelcase.
+1. Camelcase gebruiken.
 
 ### Format
-1. Write custom properties first, then HTML native properties in HTML tags.
-2. Add comments to explain HTML tags that might be hard to understand and
-anywhere else necessary.
+1. Comments toevoegen om html tags uit te leggen.
 
 ## CSS Style Guide
 ### Naming
-1. Write words in lowercase
-2. For wrapper classes, use words wrapper, box, or container like <my-class>-
-wrapper, <my-class>-box, <my-class>-container, e.g. page-wrapper, itembox, card-container.
-3. Write meaningful and descriptive names for classes.
-4. Do not write abbreviation for words, e.g. msg and btn.
-Format
-1. Write no more than 4 words for each name.
-2. Avoid inline styles on HTML elements and write a class for it instead, unless it is
-really necessary.
-3. Avoid styling HTML tags in style scripts, add a class for the tags.
-4. Avoid the overuse of !important.
-5. Write font-size in em, if TV screen need to be supported.
-6. Set the indentation to 2 spaces.
-7. Write no more than 3 levels of nesting in SCSS code.
-8. Write CSS code in mobile-first approach.
-9. .my-class {
-10. background-color: red;
-11. font-size: 12px;
-12. opacity: 0.7;
-13. }
-14.
+1. Camelcase gebruiken.
+2. Logische en duidelijke namen voor classes gebruiken.
+
+### Format
+1. Size zoveel mogelijk in em gebruiken.
+2. Logisch formaat gebruiken, afhankelijk van het onderwerp wat we kiezen.
+3. 
+
 15. @media screen and (min-width: 768px) {
 16. .my-class {
 17. /* This will override the opacity: 0.7 */
