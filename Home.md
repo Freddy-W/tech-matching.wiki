@@ -7,21 +7,18 @@ Ons doel voor dit vak is om een matching website te maken.
 Naming
 1. Write custom HTML tag names in Camelcase.
 
-Format
+### Format
 1. Write custom properties first, then HTML native properties in HTML tags.
-2. Write custom props in kebab-case, e.g. <MyTag :my-prop=”1” />.
-3. Write custom props in different lines if there are more than 3 props for an
-HTML tag.
-4. Add comments to explain HTML tags that might be hard to understand and
+2. Add comments to explain HTML tags that might be hard to understand and
 anywhere else necessary.
-5. Set the indentation to 2 spaces.
-Structure
+
+### Structure
 1. Refactor the v-if statement into a computed property or a function if it is too
 long.
 
 ## CSS Style Guide
-Naming
-1. Write words in lowercase and link them by hyphens (kebab-case or spinalcase).
+## Naming
+1. Write words in lowercase
 2. For wrapper classes, use words wrapper, box, or container like <my-class>-
 wrapper, <my-class>-box, <my-class>-container, e.g. page-wrapper, itembox, card-container.
 3. Write meaningful and descriptive names for classes.
