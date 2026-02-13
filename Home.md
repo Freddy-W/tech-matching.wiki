@@ -21,14 +21,7 @@ Naming
 
 ### Structure
 1. Algemene stijl gebruiken, en aanpassen per element als dat nodig is.
-2. 
 
-2. Write layout specific styles within each layout component. These styles are only
-shared with components within that layout, e.g. auth-layout.
-3. Overwrite the styles of an element in its own component if necessary by adding
-a new class.
-4. Write component specific styles into style tag, only import shared styles and
-SCSS base files.
 ## JavaScript Style Guide
 Naming
 1. Write words in camel case.
