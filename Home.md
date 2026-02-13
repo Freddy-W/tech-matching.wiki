@@ -13,7 +13,7 @@ Naming
 anywhere else necessary.
 
 ## CSS Style Guide
-## Naming
+### Naming
 1. Write words in lowercase
 2. For wrapper classes, use words wrapper, box, or container like <my-class>-
 wrapper, <my-class>-box, <my-class>-container, e.g. page-wrapper, itembox, card-container.
