@@ -67,7 +67,7 @@ shared with components within that layout, e.g. auth-layout.
 a new class.
 4. Write component specific styles into style tag, only import shared styles and
 SCSS base files.
-JavaScript Style Guide
+## JavaScript Style Guide
 Naming
 1. Write words in camel case.
 2. Write meaningful and descriptive names, e.g. toggleInfoPanel,
