@@ -5,8 +5,7 @@ Ons doel voor dit vak is om een matching website te maken.
 ## HTML Style Guide
 
 Naming
-1. Write custom HTML tag names in Pascal case with self closing tag if you do not
-have slots inside, e.g. <MyTag/>.
+1. Write custom HTML tag names in Camelcase.
 
 Format
 1. Write custom properties first, then HTML native properties in HTML tags.
