@@ -2,10 +2,12 @@ Welcome to the tech-matching wiki!
 
 Ons doel voor dit vak is om een matching website te maken.
 
-HTML Style Guide
+## HTML Style Guide
+
 Naming
 1. Write custom HTML tag names in Pascal case with self closing tag if you do not
 have slots inside, e.g. <MyTag/>.
+
 Format
 1. Write custom properties first, then HTML native properties in HTML tags.
 2. Write custom props in kebab-case, e.g. <MyTag :my-prop=”1” />.
@@ -17,7 +19,8 @@ anywhere else necessary.
 Structure
 1. Refactor the v-if statement into a computed property or a function if it is too
 long.
-CSS Style Guide
+
+## CSS Style Guide
 Naming
 1. Write words in lowercase and link them by hyphens (kebab-case or spinalcase).
 2. For wrapper classes, use words wrapper, box, or container like <my-class>-
