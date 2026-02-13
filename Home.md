@@ -12,10 +12,6 @@ Naming
 2. Add comments to explain HTML tags that might be hard to understand and
 anywhere else necessary.
 
-### Structure
-1. Refactor the v-if statement into a computed property or a function if it is too
-long.
-
 ## CSS Style Guide
 ## Naming
 1. Write words in lowercase
