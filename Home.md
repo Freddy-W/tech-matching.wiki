@@ -16,29 +16,13 @@ Naming
 2. Logische en duidelijke namen voor classes gebruiken.
 
 ### Format
-1. Size zoveel mogelijk in em gebruiken.
+1. Zoveel mogelijk em gebruiken.
 2. Logisch formaat gebruiken, afhankelijk van het onderwerp wat we kiezen.
-3. 
 
-15. @media screen and (min-width: 768px) {
-16. .my-class {
-17. /* This will override the opacity: 0.7 */
-18. opacity: 1;
-19. }
-}
-20. Set correct breakpoints:
-From Up to Corresponding name
-0 575px XS
-576px 767px SM
-768px 991px MD
-992px 1199px LG
-1200px 1599px XL
-1600px 2559px XXL
-2600PX above TV
-Only add custom media queries if necessary.
-Structure
-1. Write general styles for basic elements into a shared file, these styles are shared
-by all components, e.g. button-main.
+### Structure
+1. Algemene stijl gebruiken, en aanpassen per element als dat nodig is.
+2. 
+
 2. Write layout specific styles within each layout component. These styles are only
 shared with components within that layout, e.g. auth-layout.
 3. Overwrite the styles of an element in its own component if necessary by adding
