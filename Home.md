@@ -28,5 +28,6 @@ Ons doel voor dit vak is om een matching website te maken.
 5. Branches per functie/onderdeel.
 6. Dubbele code verwijderen.
 
-##Ons concept
+## Ons concept
+
 Het idee is om een website te maken waar reizigers kunnen matchen met andere reizigers gebaseerd op de stad waar ze heen gaan. Ze kunnen matchen op de stad zelf, maar ook op activiteiten in die stad die ze leuk vinden. We gebruiken hiervoor een API die van elke stad een aantal activiteiten/landmarks teruggeeft. Gebruikers kunnen dit soort activiteiten liken of opslaan op hun account en op die manier gematcht worden met andere gebruikers die naar dezelfde stad gaan en/of daar dezelfde interesses in hebben.
