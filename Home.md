@@ -10,7 +10,7 @@ Ons doel voor dit vak is om een matching website te maken.
 ## CSS Style Guide
 1. Camelcase gebruiken.
 2. Logische en duidelijke namen voor classes gebruiken.
-3. Zoveel mogelijk em gebruiken.
+3. Zoveel mogelijk em en vh/vw/dvh gebruiken.
 4. Logisch formaat gebruiken, afhankelijk van het onderwerp wat we kiezen.
 5. Algemene stijl gebruiken, en aanpassen per element als dat nodig is.
 
