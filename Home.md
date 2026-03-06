@@ -36,10 +36,13 @@ Het idee is om een carpool-app te maken waar mensen die bijvoorbeeld naar een co
 
 1. Persoonlijk account / inloggen
 Op je persoonlijke account kan je zien naar welke concerten je gaat, aanpassen of je een rijbewijs of auto hebt of niet.
+
 2. Matching, zoeken & favorieten
 Op deze app kan je concerten opzoeken en aangeven dat je erheen gaat, dan kan je vervolgens aangeven of je een auto hebt, of dat je met iemand mee kan rijden naar het concert.
+
 3. Filters
 Je kan filteren op basis van leeftijd, autotype (elektrisch, diesel, benzine, deelauto/huren) & afwijking van de route, als jij een rit aabiedt.
+
 4. Extra functionalieten
 Om ervoor te zorgen dat mensen hun auto graag beschikbaar maken, moet iedereen die meerijdt bijbetalen voor de rit, benzine & een kleine "service-fee" voor de bestuurder. 
 
