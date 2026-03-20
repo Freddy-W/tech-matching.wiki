@@ -1,13 +1,16 @@
 ## Feedback van de vorige keer
 
+#### Ontwerp
 * Wanneer je moeite hebt met ontwerp kun je ook basic assets gebruiken in Figma
 * Je zou je auto kunnen opslaan in je account
 * Lijst maken met regels voor in de auto, zoals niet drinken, roken, geen zanderige kleding.
 * Eerste balk in de menu opties ziet er het beste uit
 
+#### Code
 * Info over hoe ejs nou echt werkt
 * Backend eerst, css laatst
 
+#### Functies en Ontwerp
 * Moet je een wallet kunnen toevoegen aan de app
 * LPG is ook bezine
 * Extra scherm voor de opgeslagen concerten
