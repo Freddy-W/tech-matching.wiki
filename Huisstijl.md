@@ -19,3 +19,5 @@ Van daaruit hebben we een design gemaakt voor onze app waarin we deze kleuren ge
 Toen we het design voor de app hadden gemaakt, kwamen we erachter dat de lijnen van de snelheidsmeter niet goed te zien waren, daarom besloten we om die dikker te maken. Daar hebben we feedback over gevraagd en zo zijn we erachter gekomen dat het linker ontwerp nog echt leest als een snelheidsmeter en het rechter minder. Daarom gebruiken we vanaf nu het linker ontwerp.
 
 ![Nieuwe logo concepten](url)
+
+Huisstijl door Frederique
