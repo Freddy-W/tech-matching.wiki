@@ -3,7 +3,7 @@ Wij maken een matching app die mensen met elkaar matcht op basis van concerten w
 Eerst hebben we een aantal schetsen gemaakt om op ideeën te komen. Ons logo is een snelheidsmeter met een bliksemschicht, omdat je met carpoolen veel sneller op je bestemming aankomt dan met het ov.
 
 ![Schetsen voor het logo](../static/images/schets.jpg)
-<img src="static/images/schets.jpg">
+
 Daarna is het logo in Adobe Illustrator in een vector veranderd en zijn we op zoek gegaan naar kleuren die bij het logo en concept pasten.
 
 ![1e ronde kleuren](/static/images/kleur-1.png)![2e ronde kleuren](/static/images/kleur-2.png)
