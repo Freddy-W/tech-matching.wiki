@@ -1,4 +1,4 @@
-Welcome to the tech-matching wiki!
+Welcome to the tech-matching wiki!![schets](static/images/schets.jpg)
 
 Ons doel voor dit vak is om een matching website te maken.
 
