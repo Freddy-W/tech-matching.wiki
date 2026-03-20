@@ -15,7 +15,7 @@
 * Rijd je heen en terug en is iemand BOB
 * Footer heeft betere icons nodig
 
-####Team
+###Team
 * Communicatie moet beter
 * Afspraken navolgen
 
