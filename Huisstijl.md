@@ -8,7 +8,7 @@ Daarna is het logo in Adobe Illustrator in een vector veranderd en zijn we op zo
 
 ![1e ronde kleuren](url)![2e ronde kleuren](url)
 
-Na feedback in de groep zijn we geland op het blauwe logo dat we nu hebben. Dit omdat we vinden dat deze klueren zorgen voor een duidelijk contrast en passen bij ons concept. Concerten waar het vaak donker is, zodat spotlights tot hun recht komen en een lichte kleur blauw voor het elektrische gevoel.
+Na feedback in de groep zijn we geland op het blauwe logo dat we nu hebben. Dit omdat we vinden dat deze kleuren zorgen voor een duidelijk contrast en passen bij ons concept. Concerten waar het vaak donker is, zodat spotlights tot hun recht komen en een lichte kleur blauw voor het elektrische gevoel.
 
 ![Uiteindelijke kleuren logo](url)
 
