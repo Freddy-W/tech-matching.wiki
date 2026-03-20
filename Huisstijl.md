@@ -20,4 +20,8 @@ Toen we het design voor de app hadden gemaakt, kwamen we erachter dat de lijnen 
 
 ![Nieuwe logo concepten](url)
 
+Ook besloten we tijdens het maken van het design van de app dat we EventRide toch geen geweldige naam vonden. Daarom is het nu GigRide.
+
+![GigRide](url)
+
 Huisstijl door Frederique
