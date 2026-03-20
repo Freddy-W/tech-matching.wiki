@@ -34,9 +34,9 @@ En daarnaast hebben we ook een deel van onze huisstijl (met name het logo) uitge
 Daarna gaan we verder met het werkend maken van de pagina's en als laatste de css.
 
 ## Nieuwe Feedback
-### Profielfoto
+#### Profielfoto
 * Standaard avatar in de static map, aanpassen en oude profielfoto verwijderen (via Multer?)
 * Foto's daarvoor in een uploads map en later in .gitignore(?)
 
-### Favorieten
+#### Favorieten
 * Zorg dat concerten niet dubbel opgeslagen worden in de array met concert ID's
