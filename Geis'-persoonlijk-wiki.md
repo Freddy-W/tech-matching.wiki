@@ -56,17 +56,21 @@ Ook hadden we de DR & Wiki bij moeten houden.
 Individuele feedback:
 ### **Freddy**:
 Tip: Probeer meer te communiceren waar je mee bezig bent, of je hulp nodig hebt, want dit kon ik vaak niet helemaal aflezen. Ook iets meer initiatief/enthousiasme te tonen om een andere functie te maken.
+
 Top: Kwam in de conceptfase met veel iteraties van alles. verschillende logo's, fonts, kleuren en vroeg hier ook heel goed onze mening om zodat het een communale beslissing is.
-### **David**
+### **David:**
 Tip: Iets meer intiatief tonen om nog verdere functionalietiten uit te werken.
+
 Top: Werkte goed aan de API, en nam een functie aan als je aan hem vroeg om te helpen.
-### **Toria**
+### **Toria:**
 Tip: Iets meer aangeven of je iets van ons nodig hebt, of dat we door moeten werken. Voor mijn gevoel zijn filters iets wat best wel laat in het proces gemaakt kan worden, omdat best wat al op zijn plek moet staan om het goed te kunnen laten werken. En ook meer communiceren waar je mee bezig bent enz.
-Top: Deed haar deel altijd wel gewoon goed en reageerde 
+
+Top: Deed haar deel altijd wel gewoon goed en reageerde vaak best snel als dat nodig was
 
 Dit zijn tips/tops die ik mezelf zou geven.
-### **Geis**
+### **Geis:**
 Tip: Beter communiceren of je hulp nodig hebt, of aangeven dat iemand een functionaliteit moet overnemen & vaker terugkoppelen bij het team.
+
 Top: Ik probeerde meer initiatief te tonen tijdens het project.
 
 ## 6. Professioneel en georganiseerd ontwerpen
