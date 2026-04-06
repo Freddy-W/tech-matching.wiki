@@ -18,4 +18,10 @@ Daarnaast hebben we persona's gemaakt. Die zijn hieronder te zien.
 Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen maken van onze website. De een heeft geen rijbewijs maar wil graag naar het concert en niet met het ov. De ander is eenzaam en wil graag een concert buddy. Of ze willen liever niet veel betalen en door mee te rijden of anderen mee te laten rijden kan je de kosten splitten.
 
 ## Conceptualiseren & verbeelden
-Aan de hand van onze job stories hebben we concepten gemaakt in figma.
+Aan de hand van onze job stories hebben we schetsen gemaakt in figma. 
+<img width="743" height="226" alt="image" src="https://github.com/user-attachments/assets/37ebed4a-9ba6-47e3-8e4b-767a1d5b96d7" />
+Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Daarna hebben we wat kleur toegevoegd.
+<img width="602" height="139" alt="image" src="https://github.com/user-attachments/assets/8be4a8ca-81ab-4987-87ed-ddb2b24dc0b0" />
+Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
+<img width="822" height="666" alt="image" src="https://github.com/user-attachments/assets/41439acb-e7e4-4d8a-b5f6-557e34ac07cd" />
+Dankzij deze schermen konden we goed verder met het programmeren van onze website.
