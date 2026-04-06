@@ -20,13 +20,24 @@ Vervolgens hebben we gekeken naar gebruikersbelangen. Hierbij hebben we 2 person
 
 ## 2. Conceptualiseren & verbeelden
 
-Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen. Uiteindelijk hebben we ervoor gekozen om de gebruiker een optie te geven als ze een concert hebben geselecteerd om hun auto aan te bieden, of juist een auto te zoeken.
+Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen, hier was ik best actief mee bezig. Uiteindelijk hebben we ervoor gekozen om de gebruiker een optie te geven als ze een concert hebben geselecteerd om hun auto aan te bieden, of juist een auto te zoeken.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-1.png|alt=app design 1]]
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-2.png|alt=app design 2]]
 
 ## 3. Prototypen & uitwerken
-Na het afronden van het concept & het design ben ik begonnen aan de log in & registratie pagina. Hiervoor moest ik data sturen van en naar de database; op het begin was dit best wel lastig om onder de knie te krijgen, maar na wat YouTube video's kijken, websites zoals stack overflow & de wiki van MongoDB bekijken, heb ik gekozen om **Mongoose **te gebruiken. Ook heb ik er natuurlijk voor gezorgd dat de wachtwoorden op een veilige manier bewaard worden door middel van **bcryptjs**. Deze encrypt de wachtwoorden en slaat deze op in de database. 
+Na het afronden van het concept & het design ben ik begonnen aan de log in & registratie pagina. Hiervoor moest ik data sturen van en naar de database; op het begin was dit best wel lastig om onder de knie te krijgen, maar na wat YouTube video's kijken, websites zoals stack overflow & de wiki van MongoDB bekijken, heb ik gekozen om **Mongoose ** te gebruiken. Ook heb ik er natuurlijk voor gezorgd dat de wachtwoorden op een veilige manier bewaard worden door middel van **bcryptjs**. Deze encrypt de wachtwoorden en slaat deze op in de database. 
 We hebben met het groepje afgesproken dat we beginnen met puur en alleen functionaliteit van de pagina. De CSS komt pas als laatste aan kaart, zodat eerst alles goed werkt voordat we het er goed uit laten zien. 
+Een van de grootste dingen waar ik tijdens het coderen tegen aanliep was de juiste info meegeven naar de volgende pagina (listing id, event id, user id vooral). Hierdoor was het veel worstelen met variabelen doorgeven aan de volgende pagina & deze op de juiste manier laten zien.
+Mijn favoriete pagina om te maken was de individuele listings pagina, hier kwam toch alles samen waar ik aan had gewerkt, en dat maakte het heel fijn om aan te werken
+
+### Log-in pagina
+Voor de log in & registratie pagina was het mijn eerste keer dat ik met MongoDB werkte, hierdoor was het veel dingen proberen en uitvogelen hoe het werkte. Nadat ik de informatie had gepost op de database, en deze ook weer terug kon halen om te checken of een user wel echt bestond, moest ik ook opslaan dat ze ingelogd waren om pagina's zoals de listing aanmaken & joinen werkend te maken. Hiervoor had ik sessions gebruikt. Sessions slaan de informatie van de user 1 dag in de cookies op, zodat ze ingelogd blijven.
+
+### Listings pagina
+
+### User pagina
+
+### Reviews pagina
 
 ## 4. Evalueren
 
