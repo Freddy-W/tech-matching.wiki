@@ -1,0 +1,1 @@
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/persona.png|alt=Afbeelding van onze vier persona's]]
