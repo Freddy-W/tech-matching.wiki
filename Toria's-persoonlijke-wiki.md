@@ -23,5 +23,5 @@ Aan de hand van onze job stories hebben we schetsen gemaakt in figma.
 Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Daarna hebben we wat kleur toegevoegd.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/tweedeschets.png|alt=Afbeelding van tweede versie schermen]]
 Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
-[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/persona.png|alt=Afbeelding van onze definitieve schermen]]
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/derdeschets.png|alt=Afbeelding van onze definitieve schermen]]
 Dankzij deze schermen konden we goed verder met het programmeren van onze website.
