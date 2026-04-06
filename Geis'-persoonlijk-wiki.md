@@ -1,13 +1,18 @@
 # Intro
 Op deze wiki omschrijf ik mijn ontwikkeling en proces bij Project Tech. Dit laat ik zien door middel van de CMD-Competenties.
 
-Voor dit project hebben wij een webpagina gemaakt waarop je samen met andere concertliefhebbers naar een evenement kan rijden (carpoolen). In het groepje was ik niet per se een leider, maar kwam ik vaak wel met het initiatief om wat toe te voegen, of om ergens mee te helpen waar dat nodig was.
+Voor dit project hebben wij een webpagina gemaakt waarop je samen met andere concertliefhebbers naar een evenement kan rijden (carpoolen). In het groepje was ik niet per se een leider, maar kwam ik vaak wel met het initiatief om wat toe te voegen of aan te passen, of om ergens mee te helpen waar dat nodig was. Mijn taken waren voornamelijk de:
+* Login & registratie pagina.
+* User pagina.
+* Review's laten zien & aanmaken
+* Listings maken & joinen.
+* CSS voor index, gekozen-concert & listings.
 
-### 1. Oriënteren en begrijpen
+## 1. Oriënteren en begrijpen
 
 Op het begin van ons proces moesten wij een idee bedenken waarop we onze website gingen baseren. Hier kwamen de 3 volgende ideeën uit:
 1. Een carpool app voor concerten
-2. Een 
+2. Een stedentrip app, waar je een route uitgestippeld krijgt op basis van de aangegeven eisen. (musea, concerten etc)
 3. 
 Uiteindelijk hebben we voor het eerste idee gekozen. Deze sprak ons het meeste aan en hadden we al een goed idee wat voor API we ervoor konden gebruiken.
 
@@ -15,31 +20,15 @@ Vervolgens hebben we gekeken naar gebruikersbelangen. Hierbij hebben we 2 person
 
 ## 2. Conceptualiseren & verbeelden
 
-Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web-app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen.
+Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen. Uiteindelijk hebben we ervoor gekozen om de gebruiker een optie te geven als ze een concert hebben geselecteerd om hun auto aan te bieden, of juist een auto te zoeken.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-1.png|alt=app design 1]]
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-2.png|alt=app design 2]]
 
-Beroepstaken en -activiteiten
-Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.
-Bewijslast
+## 3. Prototypen & uitwerken
+Na het afronden van het concept & het design ben ik begonnen aan de log in & registratie pagina. Hiervoor moest ik data sturen van en naar de database; op het begin was dit best wel lastig om onder de knie te krijgen, maar na wat YouTube video's kijken, websites zoals stack overflow & de wiki van MongoDB bekijken, heb ik gekozen om **Mongoose **te gebruiken. Ook heb ik er natuurlijk voor gezorgd dat de wachtwoorden op een veilige manier bewaard worden door middel van **bcryptjs**. Deze encrypt de wachtwoorden en slaat deze op in de database. 
+We hebben met het groepje afgesproken dat we beginnen met puur en alleen functionaliteit van de pagina. De CSS komt pas als laatste aan kaart, zodat eerst alles goed werkt voordat we het er goed uit laten zien. 
 
-    Job stories
-    Concepten
-
-3. Prototypen & uitwerken
-
-
-Beroepstaken en -activiteiten
-Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
-
-Bewijslast
-
-    (Scherm)schetsen, Stijlblad,
-    Wireframes
-    Werkend prototype
-    Documentatie (Readme)
-
-4. Evalueren
+## 4. Evalueren
 
 Beroepstaken en -activiteiten
 Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.
