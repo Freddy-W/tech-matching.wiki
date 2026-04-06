@@ -61,7 +61,7 @@ Top: Kwam in de conceptfase met veel iteraties van alles. verschillende logo's, 
 ### **David:**
 Tip: Iets meer intiatief tonen om nog verdere functionalietiten uit te werken.
 
-Top: Werkte goed aan de API, en nam een functie aan als je aan hem vroeg om te helpen.
+Top: Werkte goed en snel aan de API, en nam een functie aan als je aan hem vroeg om te helpen.
 ### **Toria:**
 Tip: Iets meer aangeven of je iets van ons nodig hebt, of dat we door moeten werken. Voor mijn gevoel zijn filters iets wat best wel laat in het proces gemaakt kan worden, omdat best wat al op zijn plek moet staan om het goed te kunnen laten werken. En ook meer communiceren waar je mee bezig bent enz.
 
@@ -74,16 +74,10 @@ Tip: Beter communiceren of je hulp nodig hebt, of aangeven dat iemand een functi
 Top: Ik probeerde meer initiatief te tonen tijdens het project.
 
 ## 6. Professioneel en georganiseerd ontwerpen
+Ik denk dat dit voor ons nog een aandachtspuntje is. Ik heb geprobeerd om dingen met GitHub Issues aan te geven wat er nog moet gebeuren/wat er fout gaat, en in elke Pull Request aangegeven wat er is verandered
 
-Beroepstaken en -activiteiten
-Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.
 
-Bewijslast
-
-    Projectplanning in GitHub (kanban)
-    Verslaglegging in GitHub (wiki)
-
-7. Vakkundig en onderzoekend ontwerpen
+## 7. Vakkundig en onderzoekend ontwerpen
 
 Toen we bezig waren met het maken van de web-app hebben we vooral rekening gehouden met technieken zoals:
 * CamelCase
@@ -93,4 +87,10 @@ We hebben ook rekening gehouden met:
 * Gebruiksvriendelijkheid
 * Visuele hiërarchie
 * Een duidelijke structuur
+
+## Conclusie
+In dit project heb ik me enorm ontwikkeld in de back end. Ik heb voornamelijk leren werken met:
+* MongoDB/Mongoose
+* front- en back end goed samen laten werken
+* ejs & node
 
