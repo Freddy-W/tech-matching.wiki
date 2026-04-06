@@ -30,14 +30,38 @@ We hebben met het groepje afgesproken dat we beginnen met puur en alleen functio
 Een van de grootste dingen waar ik tijdens het coderen tegen aanliep was de juiste info meegeven naar de volgende pagina (listing id, event id, user id vooral). Hierdoor was het veel worstelen met variabelen doorgeven aan de volgende pagina & deze op de juiste manier laten zien.
 Mijn favoriete pagina om te maken was de individuele listings pagina, hier kwam toch alles samen waar ik aan had gewerkt, en dat maakte het heel fijn om aan te werken
 
-### Log-in pagina
+
+### Log-in/registratie pagina
 Voor de log in & registratie pagina was het mijn eerste keer dat ik met MongoDB werkte, hierdoor was het veel dingen proberen en uitvogelen hoe het werkte. Nadat ik de informatie had gepost op de database, en deze ook weer terug kon halen om te checken of een user wel echt bestond, moest ik ook opslaan dat ze ingelogd waren om pagina's zoals de listing aanmaken & joinen werkend te maken. Hiervoor had ik sessions gebruikt. Sessions slaan de informatie van de user 1 dag in de cookies op, zodat ze ingelogd blijven.
 
-### Listings pagina
+<img width="674" height="430" alt="image" src="https://github.com/user-attachments/assets/dfbffb84-d27d-4966-bfca-5e09371be672" />
+<img width="741" height="541" alt="image" src="https://github.com/user-attachments/assets/1b5f1add-2379-4d32-bf5b-3767975c3f75" />
 
 ### User pagina
+Na het maken van de Log-in en registratie pagina hield ik mij bezig met de user pagina. Hier moest alle informatie komen van de user, en moest de user deze ook aan kunnen passen. Hier was het eigenlijk een kwestie van de data uit de database meegeven aan de .ejs, zodat ik deze vervolgens kon callen in het ejs bestand zelf. Dit was uiteindelijk gelukt, en deed hij het ook als je op iemand anders profiel klikte op bijvoorbeeld de listing.
+ 
+<img width="587" height="313" alt="image" src="https://github.com/user-attachments/assets/3cdf1e10-8734-46d5-b02f-c6007fad76f5" />
+
+### Listings pagina
+De listings pagina was een stuk lastiger, want er kwamen ineens een heleboel samen zoals de event id, user id, en nog alle andere users. Ik heb hiervoor gekozen om alle event data constant in de URL mee te geven, en wanneer je op een listing klikt, hij alleen de listing id meegeeft.
+
+<img width="908" height="587" alt="image" src="https://github.com/user-attachments/assets/34e28ead-10c8-4448-ad6d-25e591b36990" />
+<img width="947" height="409" alt="image" src="https://github.com/user-attachments/assets/270f8c7b-11e5-403c-b86d-401c6a63a06d" />
+<img width="675" height="359" alt="image" src="https://github.com/user-attachments/assets/8c0da0d0-011f-459f-9a58-9be7ac115463" />
+
+Ook hebben we een losse pagina per listing, hier kan je informatie zien van passagiers en de listing joinen.
+<img width="688" height="506" alt="image" src="https://github.com/user-attachments/assets/a9f32355-f8c1-435e-ad95-b969615ca7ed" />
+
 
 ### Reviews pagina
+De reviews pagina was best wel straigth forward, alleen moest ik ervoor zorgen dat er een duidelijk verschil was tussen de "reviewer" en "reviewee", hier had ik nog niet super erg over na gedacht van te voren, maar dit is uiteindelijk gelukt door de userid van de session te pakken voor de reviewer, en de userid uit de url voor de reviewee. Hierna is het simpelweg gewoon data sturen naar de database, om deze later op het profiel te laten zien. Ook heb ik hier een gemiddeldeReview bij geintegreerd, waardoor er een gemiddeld aantal sterren tevoorschijn komt.
+
+<img width="1029" height="452" alt="image" src="https://github.com/user-attachments/assets/84cee159-427f-4534-8e7c-031bb0ae1c1a" />
+
+
+### Middleware
+Om ervoor te zorgen dat de username linksboven op elke pagina te zien is, een kleine toevoeging, maar wel fijn voor UX. Hiervoor heb ik de wiki van express gebruikt om het te laten werken.
+<img width="575" height="298" alt="image" src="https://github.com/user-attachments/assets/6e24c42a-da31-47cd-997e-2c37f849fd20" />
 
 ## 4. Evalueren
 
@@ -50,10 +74,12 @@ Bewijslast
 
 ## 5. Samen ontwerpen
 
-Ik denk dat voor dit project de samenwerking van alle 4 de kanten beter kon, voornamelijk de communicatie. We waren allemaal vaak wel bezig met het project, maar voor mij hing er niet echt een samenwerkende sfeer, en werd er ook niet super veel gepraat, tenzij het echt nodig was. Hierdoor waren er ook vaker merges die fout gingen, waardoor anderen weer hun stukje code moesten debuggen. Ik merkte dat ik en David vaak wel vaker afspraken maakte, omdat onze functies iets dichter bij elkaar lagen & omdat we elkaar sowieso vaker spreken naast school. Bij nader inzien hadden we deze afspraken misschien ook beter gewoon in de groepsapp moeten sturen. Ook hadden we een iets duidelijkere taakverdeling vanaf dag 1 moeten maken. Er was een taakverdeling aanwezig, maar deze was zo minimalistisch, dat ik soms ergens voor moest invallen omdat die functie eigenlijk helemaal niet besproken was wie die ging doen. (denk aan de review & listing functie) We hadden eigenlijk elke pagina langs moeten gaan & moeten zeggen wie die functie gaat uitwerken. 
+Ik denk dat voor dit project de samenwerking van alle 4 de kanten beter kon, voornamelijk de communicatie. We waren allemaal vaak wel bezig met het project, maar voor mij hing er niet echt een samenwerkende sfeer, en werd er ook niet super veel gepraat, tenzij het echt nodig was. Hierdoor waren er ook vaker merges die fout gingen, waardoor anderen weer hun stukje code moesten debuggen. Ik merkte dat ik en David vaak wel vaker afspraken maakte, omdat onze functies iets dichter bij elkaar lagen & omdat we elkaar sowieso vaker spreken naast school. Bij nader inzien hadden we deze afspraken misschien ook beter gewoon in de groepsapp moeten sturen.
+
+Ook hadden we een iets duidelijkere taakverdeling vanaf dag 1 moeten maken. Er was een taakverdeling aanwezig, maar deze was zo minimalistisch, dat ik soms ergens voor moest invallen omdat die functie eigenlijk helemaal niet besproken was wie die ging doen. (denk aan de review & listing functie) We hadden eigenlijk elke pagina langs moeten gaan & moeten zeggen wie die functie gaat uitwerken. 
 Ook hadden we de DR & Wiki bij moeten houden. 
 
-Individuele feedback:
+## Korte individuele feedback:
 ### **Freddy**:
 Tip: Probeer meer te communiceren waar je mee bezig bent, of je hulp nodig hebt, want dit kon ik vaak niet helemaal aflezen. Ook iets meer initiatief/enthousiasme te tonen om een andere functie te maken.
 
