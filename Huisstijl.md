@@ -26,4 +26,4 @@ Ook besloten we tijdens het maken van het design van de app dat we EventRide toc
 
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/gigride.png|alt=GigRide]]
 
-Huisstijl door Frederique
+Huisstijl geschreven door Frederique, app-design door Geis & Frederique.
