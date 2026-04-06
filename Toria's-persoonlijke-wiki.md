@@ -1,7 +1,7 @@
 # Intro
 Mijn functie was het filteren. Bij ons moesten de concerten gefilterd worden op de homepagina en ook de lijst met aangeboden auto's. Daarnaast heb ik ook geholpen met de header en de footer partials.
 
-# Oriënteren en begrijpen
+## Oriënteren en begrijpen
 In de eerste fase van het project hebben we veel uitleg gekregen over wat we uiteindelijk moeten gaan maken en voorbeelden en uitleg van code met oefenopdrachten. 
 
 We hebben 3 ideeën bedacht, namelijk:
@@ -17,5 +17,5 @@ Daarnaast hebben we persona's gemaakt. Die zijn hieronder te zien.
 
 Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen maken van onze website. De een heeft geen rijbewijs maar wil graag naar het concert en niet met het ov. De ander is eenzaam en wil graag een concert buddy. Of ze willen liever niet veel betalen en door mee te rijden of anderen mee te laten rijden kan je de kosten splitten.
 
-# Conceptualiseren & verbeelden
+## Conceptualiseren & verbeelden
 Aan de hand van onze job stories hebben we concepten gemaakt in figma.
