@@ -11,3 +11,5 @@ We hebben 3 ideeën bedacht, namelijk:
 3. Mensen kunnen foto’s uploaden op een app, waardoor ze daarna kunnen matchen met andere fotograven, die dezelfde soort foto’s maken, zoals carspotting of natuurfoto’s. Daardoor kunnen ze samen foto’s maken of foto’s uitwisselen. Of een voorstelling organiseren. Gebruikers uploaden dus de foto’s waardoor ze dus kunnen matchen met andere gebruikers. En ze geven aan waar ze ongeveer wonen, zodat het bij elkaar in de buurt is.
 
 Uiteindelijk zijn we voor het eerste idee gegaan, de carpool naar concerten. Die sprak ons het meeste aan, in combinatie met dat we daar betere API’s voor konden vinden, in tegenstelling tot de andere opties. [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/persona.png|alt=Afbeelding van onze vier persona's]]
+
+Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen maken van onze website. De een heeft geen rijbewijs maar wil graag naar het concert en niet met het ov. De ander is eenzaam en wil graag een concert buddy. Of ze willen liever niet veel betalen en door mee te rijden of anderen mee te laten rijden kan je de kosten splitten.
