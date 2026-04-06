@@ -65,12 +65,7 @@ Om ervoor te zorgen dat de username linksboven op elke pagina te zien is, een kl
 
 ## 4. Evalueren
 
-Beroepstaken en -activiteiten
-Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.
 
-Bewijslast
-
-    Verslag van gestructureerde evaluatiemethode
 
 ## 5. Samen ontwerpen
 
@@ -118,5 +113,5 @@ We hebben ook rekening gehouden met:
 In dit project heb ik me enorm ontwikkeld in de back end. Ik heb voornamelijk leren werken met:
 * MongoDB/Mongoose
 * front- en back end goed samen laten werken
-* ejs & node
+* ejs & nodejs
 
