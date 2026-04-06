@@ -25,7 +25,7 @@ Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-f
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-2.png|alt=app design 2]]
 
 ## 3. Prototypen & uitwerken
-Na het afronden van het concept & het design ben ik begonnen aan de log in & registratie pagina. Hiervoor moest ik data sturen van en naar de database; op het begin was dit best wel lastig om onder de knie te krijgen, maar na wat YouTube video's kijken, websites zoals stack overflow & de wiki van MongoDB bekijken, heb ik gekozen om **Mongoose ** te gebruiken. Ook heb ik er natuurlijk voor gezorgd dat de wachtwoorden op een veilige manier bewaard worden door middel van **bcryptjs**. Deze encrypt de wachtwoorden en slaat deze op in de database. 
+Na het afronden van het concept & het design ben ik begonnen aan de log in & registratie pagina. Hiervoor moest ik data sturen van en naar de database; op het begin was dit best wel lastig om onder de knie te krijgen, maar na wat YouTube video's kijken, websites zoals stack overflow & de wiki van MongoDB bekijken, heb ik gekozen om **Mongoose** te gebruiken. Ook heb ik er natuurlijk voor gezorgd dat de wachtwoorden op een veilige manier bewaard worden door middel van **bcryptjs**. Deze encrypt de wachtwoorden en slaat deze op in de database. 
 We hebben met het groepje afgesproken dat we beginnen met puur en alleen functionaliteit van de pagina. De CSS komt pas als laatste aan kaart, zodat eerst alles goed werkt voordat we het er goed uit laten zien. 
 Een van de grootste dingen waar ik tijdens het coderen tegen aanliep was de juiste info meegeven naar de volgende pagina (listing id, event id, user id vooral). Hierdoor was het veel worstelen met variabelen doorgeven aan de volgende pagina & deze op de juiste manier laten zien.
 Mijn favoriete pagina om te maken was de individuele listings pagina, hier kwam toch alles samen waar ik aan had gewerkt, en dat maakte het heel fijn om aan te werken
@@ -48,21 +48,28 @@ Bewijslast
 
     Verslag van gestructureerde evaluatiemethode
 
-5. Samen ontwerpen
+## 5. Samen ontwerpen
 
-Beroepstaken en -activiteiten
-Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. 
-Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.
+Ik denk dat voor dit project de samenwerking van alle 4 de kanten beter kon, voornamelijk de communicatie. We waren allemaal vaak wel bezig met het project, maar voor mij hing er niet echt een samenwerkende sfeer, en werd er ook niet super veel gepraat, tenzij het echt nodig was. Hierdoor waren er ook vaker merges die fout gingen, waardoor anderen weer hun stukje code moesten debuggen. Ik merkte dat ik en David vaak wel vaker afspraken maakte, omdat onze functies iets dichter bij elkaar lagen & omdat we elkaar sowieso vaker spreken naast school. Bij nader inzien hadden we deze afspraken misschien ook beter gewoon in de groepsapp moeten sturen. Ook hadden we een iets duidelijkere taakverdeling vanaf dag 1 moeten maken. Er was een taakverdeling aanwezig, maar deze was zo minimalistisch, dat ik soms ergens voor moest invallen omdat die functie eigenlijk helemaal niet besproken was wie die ging doen. (denk aan de review & listing functie) We hadden eigenlijk elke pagina langs moeten gaan & moeten zeggen wie die functie gaat uitwerken. 
+Ook hadden we de DR & Wiki bij moeten houden. 
 
-Bewijslast
+Individuele feedback:
+**Freddy**:
+Tip: Probeer meer te communiceren waar je mee bezig bent, of je hulp nodig hebt, want dit kon ik vaak niet helemaal aflezen. Ook iets meer initiatief/enthousiasme te tonen om een andere functie te maken.
+Top: Kwam in de conceptfase met veel iteraties van alles. verschillende logo's, fonts, kleuren en vroeg hier ook heel goed onze mening om zodat het een communale beslissing is.
+**David**
+Tip: Iets meer intiatief tonen om nog verdere functionalietiten uit te werken.
+Top: Werkte goed aan de API, en nam een functie aan als je aan hem vroeg om te helpen.
+**Toria**
+Tip: Iets meer aangeven of je iets van ons nodig hebt, of dat we door moeten werken. Voor mijn gevoel zijn filters iets wat best wel laat in het proces gemaakt kan worden, omdat best wat al op zijn plek moet staan om het goed te kunnen laten werken. En ook meer communiceren waar je mee bezig bent enz.
+Top: Deed haar deel altijd wel gewoon goed en reageerde 
 
-    Zelfreflectie in wiki
-    Quotes/verslag van
-    feedbacksessies
-    Hulp vragen aan teamleden
-    Presentatie feedbacksessies en eindpresentatie
+Dit zijn tips/tops die ik mezelf zou geven.
+**Geis**
+Tip: Beter communiceren of je hulp nodig hebt, of aangeven dat iemand een functionaliteit moet overnemen & vaker terugkoppelen bij het team.
+Top: Ik probeerde meer initiatief te tonen tijdens het project.
 
-6. Professioneel en georganiseerd ontwerpen
+## 6. Professioneel en georganiseerd ontwerpen
 
 Beroepstaken en -activiteiten
 Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.
@@ -74,15 +81,12 @@ Bewijslast
 
 7. Vakkundig en onderzoekend ontwerpen
 
-Beroepstaken en -activiteiten
-Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
+Toen we bezig waren met het maken van de web-app hebben we vooral rekening gehouden met technieken zoals:
+* CamelCase
+* Een consistente structuur
 
-Bewijslast
+We hebben ook rekening gehouden met:
+* Gebruiksvriendelijkheid
+* Visuele hiërarchie
+* Een duidelijke structuur
 
-    standaarden
-    performance
-    security
-    toegankelijkheid
-    coding standards, linters, 
-    visuele hiërarchie en consistentie,
-    user interface principes
