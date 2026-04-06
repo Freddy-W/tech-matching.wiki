@@ -3,8 +3,8 @@ Op deze wiki omschrijf ik mijn ontwikkeling en proces bij Project Tech. Dit laat
 
 Voor dit project hebben wij een webpagina gemaakt waarop je samen met andere concertliefhebbers naar een evenement kan rijden (carpoolen). In het groepje was ik niet per se een leider, maar kwam ik vaak wel met het initiatief om wat toe te voegen, of om ergens mee te helpen waar dat nodig was.
 
-### ###  1. Oriënteren en begrijpen
-***
+### 1. Oriënteren en begrijpen
+
 Op het begin van ons proces moesten wij een idee bedenken waarop we onze website gingen baseren. Hier kwamen de 3 volgende ideeën uit:
 1. Een carpool app voor concerten
 2. Een 
@@ -14,7 +14,7 @@ Uiteindelijk hebben we voor het eerste idee gekozen. Deze sprak ons het meeste a
 Vervolgens hebben we gekeken naar gebruikersbelangen. Hierbij hebben we 2 persona's gemaakt: de bestuurder & de passagiers. Hier kwam voornamelijk uit dat de passagiers zo makkelijk mogelijk hun concert & een auto willen vinden om mee te gaan. Dit kan bijvoorbeeld door middel van logische filters & een duidelijke & intuïtieve UI. Ook moeten ze alle listings goed kunnen vergelijken zodat ze de meest voordelige kunnen kiezen. De bestuurders willen zo makkelijk mogelijk hun listing toevoegen aan de app, en duidelijk zien wie meegaat, en waar ze dan heen moeten om hun op te halen. We hebben ook nog Job Stories gemaakt, deze staan in de algemene wiki.
 
 ## 2. Conceptualiseren & verbeelden
-***
+
 Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web-app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-1.png|alt=app design 1]]
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-2.png|alt=app design 2]]
