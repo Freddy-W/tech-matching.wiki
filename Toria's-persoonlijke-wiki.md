@@ -19,9 +19,9 @@ Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen 
 
 ## Conceptualiseren & verbeelden
 Aan de hand van onze job stories hebben we schetsen gemaakt in figma. 
-<img width="743" height="226" alt="image" src="https://github.com/user-attachments/assets/37ebed4a-9ba6-47e3-8e4b-767a1d5b96d7" />
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/eersteschets.png|alt=Afbeelding van onze eerste schermen]]
 Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Daarna hebben we wat kleur toegevoegd.
-<img width="602" height="139" alt="image" src="https://github.com/user-attachments/assets/8be4a8ca-81ab-4987-87ed-ddb2b24dc0b0" />
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/tweedeschets.png|alt=Afbeelding van tweede versie schermen]]
 Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
-<img width="822" height="666" alt="image" src="https://github.com/user-attachments/assets/41439acb-e7e4-4d8a-b5f6-557e34ac07cd" />
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/persona.png|alt=Afbeelding van onze definitieve schermen]]
 Dankzij deze schermen konden we goed verder met het programmeren van onze website.
