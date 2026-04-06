@@ -1,5 +1,6 @@
 # Intro
 Op deze wiki omschrijf ik mijn ontwikkeling en proces bij Project Tech. Dit laat ik zien door middel van de CMD-Competenties.
+
 Voor dit project hebben wij een webpagina gemaakt waarop je samen met andere concertliefhebbers naar een evenement kan rijden (carpoolen). In het groepje was ik niet per se een leider, maar kwam ik vaak wel met het initiatief om wat toe te voegen, of om ergens mee te helpen waar dat nodig was.
 
 ### ###  1. Oriënteren en begrijpen
@@ -14,6 +15,10 @@ Vervolgens hebben we gekeken naar gebruikersbelangen. Hierbij hebben we 2 person
 
 ## 2. Conceptualiseren & verbeelden
 ***
+Op basis van de gebruikerseisen & Job Stories, zijn we bezig gegaan met een Lo-fi schets van onze web-app. Hier waren we echt alleen bezig met de indeling & werking van de app. We waren hier aan het bedenken hoe de bestuurders hun auto zo makkelijk mogelijk hun auto kunnen toevoegen, en hoe de passagiers zich vervolgens makkelijk aan deze listing kunnen toevoegen.
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-1.png|alt=app design 1]]
+[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/app-2.png|alt=app design 2]]
+
 Beroepstaken en -activiteiten
 Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.
 Bewijslast
