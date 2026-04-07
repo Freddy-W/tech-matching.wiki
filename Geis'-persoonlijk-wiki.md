@@ -64,15 +64,20 @@ Om ervoor te zorgen dat de username linksboven op elke pagina te zien is, een kl
 <img width="575" height="298" alt="image" src="https://github.com/user-attachments/assets/6e24c42a-da31-47cd-997e-2c37f849fd20" />
 
 ## 4. Evalueren
+Tijdens mijn project heb ik het product best wel vaak getest bij anderen, en bij mezelf in de ogen van onze doelgroep (bestuurder & passagier).
+Ik heb functies op andere manieren getest zoals: 
+* Via andere wegen naar je account komen (listing, account knop & footer)
+* Allebei de persona's flows afleggen (auto aanmaken en joinen, reviews aanmaken)
 
+Dit heeft mij enorm geholpen met de functies uitbreiden & verbeteren.
 
 
 ## 5. Samen ontwerpen
 
-Ik denk dat voor dit project de samenwerking van alle 4 de kanten beter kon, voornamelijk de communicatie. We waren allemaal vaak wel bezig met het project, maar voor mij hing er niet echt een samenwerkende sfeer, en werd er ook niet super veel gepraat, tenzij het echt nodig was. Hierdoor waren er ook vaker merges die fout gingen, waardoor anderen weer hun stukje code moesten debuggen. Ik merkte dat ik en David vaak wel vaker afspraken maakte, omdat onze functies iets dichter bij elkaar lagen & omdat we elkaar sowieso vaker spreken naast school. Bij nader inzien hadden we deze afspraken misschien ook beter gewoon in de groepsapp moeten sturen.
+Ik denk dat voor dit project de samenwerking van alle 4 de kanten beter kon, voornamelijk de communicatie. We waren allemaal vaak wel bezig met het project, maar voor mij hing er niet echt een samenwerkende sfeer, en werd er tijdens de lessen ook niet super veel gepraat, tenzij het echt nodig was. Hierdoor waren er ook vaker merges en pull requests die fout gingen, waardoor anderen weer hun stukje code moesten debuggen. Het debuggen is natuurlijk wel een onderdeel van samenwerken, maar vaak was het door te communiceren te vermijden. Ik merkte dat ik en David vaak wel vaker afspraken maakte, omdat onze functies iets dichter bij elkaar lagen & omdat we elkaar sowieso vaker spreken naast school. Bij nader inzien hadden we deze afspraken misschien ook beter gewoon in de groepsapp moeten sturen.
 
-Ook hadden we een iets duidelijkere taakverdeling vanaf dag 1 moeten maken. Er was een taakverdeling aanwezig, maar deze was zo minimalistisch, dat ik soms ergens voor moest invallen omdat die functie eigenlijk helemaal niet besproken was wie die ging doen. (denk aan de review & listing functie) We hadden eigenlijk elke pagina langs moeten gaan & moeten zeggen wie die functie gaat uitwerken. 
-Ook hadden we de DR & Wiki bij moeten houden. 
+Ook hadden we een iets duidelijkere taakverdeling vanaf dag 1 moeten maken. Er was een taakverdeling aanwezig, maar deze was zo minimalistisch, dat ik soms ergens voor moest invallen omdat die functie eigenlijk helemaal niet besproken was wie die ging doen. (denk aan de review & listings functie) We hadden eigenlijk elke pagina langs moeten gaan & moeten zeggen wie die functie gaat uitwerken. 
+Ook hadden we de DR & Wiki terwijl we aan het werk waren bij moeten houden. 
 
 ## Korte individuele feedback:
 ### **Freddy**:
