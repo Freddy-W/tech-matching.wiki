@@ -60,8 +60,6 @@ Het product sluit ook aan op de behoeften van onze persona’s:
 De gebruikers die geen auto hebben kunnen gemakkelijk een concert selecteren en daarna beschikbare ritten bekijken en vergelijken. En de gebruikers die juist een auto aan willen bieden kunnen dat ook gemakkelijk doen en zien wie er mee gaat.
 
 ## Samen ontwerpen
+Dit onderdeel vond ik minder goed gaan. We waren bijna elke les niet compleet en konden daardoor minder goed met elkaar wat en hoe we het gingen doen. Wel reageerden degene die er niet waren op de vragen van anderen en zeiden meestal vantevoren dat ze er niet zouden zijn. Aangezien je soms moest wachten voordat je verder kon met je eigen functie is dat wel vervelend. Ik deed zelf het filteren en dat kon ik pas goed laten werken als de API gekoppeld was en de lijst er was.
 
-Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
-Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
-Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
-Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
+Daarnaast werd er aan het begin niet goed genoeg rekening gehouden met dat als je iets aanpast, het kan dat een andere functie niet werkt. Dat is denk ik bij iedereen wel eens gebeurd en ook door iedereen gedaan. Dichter naar het einde ging het wel beter gelukkig, en werd er vaak gezegd als ze iets gemercht hadden en gevraagd of het nog werkte. Dat vond ik wel erg fijn en hadden we eigenlijk al eerder moeten doen.
