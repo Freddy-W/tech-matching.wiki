@@ -111,7 +111,7 @@ Tip: Iets meer aangeven of je iets van ons nodig hebt, of dat we door moeten wer
 
 Top: Deed haar deel altijd wel gewoon goed en reageerde vaak best snel als dat nodig was
 
-Dit zijn tips/tops die ik mezelf zou geven.
+Dit zijn tips/tops die ik mezelf zou geven:
 ### **Geis:**
 Tip: Beter communiceren of je hulp nodig hebt, of aangeven dat iemand een functionaliteit moet overnemen & vaker terugkoppelen bij het team.
 
