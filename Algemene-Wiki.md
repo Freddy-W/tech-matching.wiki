@@ -7,3 +7,13 @@ In de eerste fase van het project hebben we 3 ideeën bedacht, namelijk:
 Uiteindelijk zijn we voor het eerste idee gegaan, de carpool naar concerten. Die sprak ons het meeste aan, in combinatie met dat we daar betere API’s voor konden vinden, in tegenstelling tot de andere opties.
 
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/persona.png|alt=Afbeelding van onze vier persona's]]
+
+Daarna hebben we schermschetsen gemaakt:
+<img width="819" height="255" alt="image" src="https://github.com/user-attachments/assets/596f2998-6865-46d5-8908-539816373053" />
+Dit waren onze eerste schetsen.
+Dit zijn onze tweede versie schermen:
+<img width="571" height="156" alt="image" src="https://github.com/user-attachments/assets/26d021e4-f0c5-46a8-8d73-640d57c69da3" />
+En dit de definitieve:
+<img width="733" height="564" alt="image" src="https://github.com/user-attachments/assets/37f7b33c-59fe-40f5-8509-994171e34378" />
+
+Het onderzoek naar de stijl staat in een aparte wiki
