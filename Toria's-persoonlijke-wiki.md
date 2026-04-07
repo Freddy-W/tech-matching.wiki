@@ -58,3 +58,10 @@ Filteren op de concerten en buddy's.
 Het product sluit ook aan op de behoeften van onze persona’s:
 
 De gebruikers die geen auto hebben kunnen gemakkelijk een concert selecteren en daarna beschikbare ritten bekijken en vergelijken. En de gebruikers die juist een auto aan willen bieden kunnen dat ook gemakkelijk doen en zien wie er mee gaat.
+
+## Samen ontwerpen
+
+Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
+Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
+Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
+Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
