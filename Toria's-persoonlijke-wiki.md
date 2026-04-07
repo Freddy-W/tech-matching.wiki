@@ -45,3 +45,5 @@ Deze functie zorgt ervoor dat als er niks over blijft na het filteren je dat te 
 
 <img width="499" height="581" alt="image" src="https://github.com/user-attachments/assets/636d63b3-bae6-4981-bb37-a4c5f1922fb4" />
 Voor het filteren op de buddy pagina werkte het vrijwel hetzelfde. Je filtert nog steeds op plaats en op brandstof. En op naam van de gebruiker.
+
+## Evalueren
