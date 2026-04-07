@@ -16,4 +16,4 @@ Dit zijn onze tweede versie schermen:
 En dit de definitieve:
 <img width="733" height="564" alt="image" src="https://github.com/user-attachments/assets/37f7b33c-59fe-40f5-8509-994171e34378" />
 
-Het onderzoek naar de stijl staat in een aparte wiki
+Het onderzoek naar de stijl staat in een aparte wiki.
