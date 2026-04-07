@@ -20,11 +20,12 @@ Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen 
 ## Conceptualiseren & verbeelden
 Vervolgens hebben we ons concept verder uitgewerkt. Dat concept is terug te lezen op de algemene wiki. Ook hebben we een eerste schets gemaakt aan de hand van de job stories en persona's:
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/eersteschets.png|alt=Afbeelding van onze eerste schermen]]
-Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien.
-
-## Prototypen & uitwerken
-Na het maken van de eerste schets/wireframes hebben we een nieuwe versie gemaakt:
+Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Na het maken van de eerste schets/wireframes hebben we een nieuwe versie gemaakt:
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/tweedeschets.png|alt=Afbeelding van tweede versie schermen]]
 Dit was onze tweede versie van de schermen en hebben we kleur toegevoegd. Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/derdeschets.png|alt=Afbeelding van onze definitieve schermen]]
 Dankzij deze schermen konden we goed verder met het programmeren van onze website.
+
+## Prototypen & uitwerken
+Nadat we de schermen gemaakt hebben ben ik verder gegaan met het coderen. Ik deed met name het filtergedeelte. Dus het filteren van de concerten op de homepagina en het filteren van de buddy's, waarbij je mee kan rijden.
+
