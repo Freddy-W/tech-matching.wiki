@@ -18,19 +18,13 @@ Daarnaast hebben we persona's gemaakt. Die zijn hieronder te zien.
 Onze persona’s hebben allerlei verschillende redenen waarom ze gebruik willen maken van onze website. De een heeft geen rijbewijs maar wil graag naar het concert en niet met het ov. De ander is eenzaam en wil graag een concert buddy. Of ze willen liever niet veel betalen en door mee te rijden of anderen mee te laten rijden kan je de kosten splitten.
 
 ## Conceptualiseren & verbeelden
-Aan de hand van onze job stories hebben we schetsen gemaakt in figma. 
+Vervolgens hebben we ons concept verder uitgewerkt. Dat concept is terug te lezen op de algemene wiki. Ook hebben we een eerste schets gemaakt aan de hand van de job stories en persona's:
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/eersteschets.png|alt=Afbeelding van onze eerste schermen]]
-Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Daarna hebben we wat kleur toegevoegd.
-[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/tweedeschets.png|alt=Afbeelding van tweede versie schermen]]
-Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
-[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/derdeschets.png|alt=Afbeelding van onze definitieve schermen]]
-Dankzij deze schermen konden we goed verder met het programmeren van onze website.
+Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien.
 
 ## Prototypen & uitwerken
-Aan de hand van onze job stories hebben we schetsen gemaakt in figma. 
-[[https://github.com/Freddy-W/tech-matching/blob/main/static/images/eersteschets.png|alt=Afbeelding van onze eerste schermen]]
-Dit was onze eerste schets. Daarin hebben we de basis van onze schermen laten zien. Daarna hebben we wat kleur toegevoegd.
+Na het maken van de eerste schets/wireframes hebben we een nieuwe versie gemaakt:
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/tweedeschets.png|alt=Afbeelding van tweede versie schermen]]
-Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
+Dit was onze tweede versie van de schermen en hebben we kleur toegevoegd. Bij deze schermen vonden we dat het een beetje te veel blauw was, dus hebben we in onze uiteindelijke versie wat meer groen toegevoegd. Dat is hieronder te zien.
 [[https://github.com/Freddy-W/tech-matching/blob/main/static/images/derdeschets.png|alt=Afbeelding van onze definitieve schermen]]
 Dankzij deze schermen konden we goed verder met het programmeren van onze website.
