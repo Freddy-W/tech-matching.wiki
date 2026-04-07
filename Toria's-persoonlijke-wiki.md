@@ -47,3 +47,14 @@ Deze functie zorgt ervoor dat als er niks over blijft na het filteren je dat te 
 Voor het filteren op de buddy pagina werkte het vrijwel hetzelfde. Je filtert nog steeds op plaats en op brandstof. En op naam van de gebruiker.
 
 ## Evalueren
+Het prototype voldoet aan de belangrijkste voorwaarden die we hadden opgesteld. Onze gebruikers kunnen namelijk:
+
+Een account aanmaken en inloggen.
+Ritten aanmaken en joinen.
+Reviews plaatsen en bekijken.
+Navigeren tussen de verschillende pagina's.
+Filteren op de concerten en buddy's.
+
+Het product sluit ook aan op de behoeften van onze persona’s:
+
+De gebruikers die geen auto hebben kunnen gemakkelijk een concert selecteren en daarna beschikbare ritten bekijken en vergelijken. En de gebruikers die juist een auto aan willen bieden kunnen dat ook gemakkelijk doen en zien wie er mee gaat.
