@@ -64,6 +64,30 @@ Dit onderdeel vond ik minder goed gaan. We waren bijna elke les niet compleet en
 
 Daarnaast werd er aan het begin niet goed genoeg rekening gehouden met dat als je iets aanpast, het kan dat een andere functie niet werkt. Dat is denk ik bij iedereen wel eens gebeurd en ook door iedereen gedaan. Dichter naar het einde ging het wel beter gelukkig, en werd er vaak gezegd als ze iets gemercht hadden en gevraagd of het nog werkte. Dat vond ik wel erg fijn en hadden we eigenlijk al eerder moeten doen.
 
+## Individuele feedback
+Frederique
+Tip: Probeer eerder om hulp te vragen, nu was je telkens lang bezig en kwam je er niet helemaal goed uit. En door dan sneller om hulp te vragen kan je ook sneller door met het volgende en blijft het leuker. Vaak als ik vroeg of het lukte zei je nee, maar wilde je niet om hulp vragen.
+
+Top: Je nam veel initiatief bij de concepten. Je was heel vaak aanwezig bij de lessen en hield ons op de hoogte als we er niet waren en wat belangrijks hadden gemist. Dat vond ik heel erg fijn.
+
+Geis
+Tip: Houd ons iets meer op de hoogte waar je mee bezig bent, zodat jij niet alles hoeft te doen. En probeer eerst te vragen of het lukt en niet zomaar iemand anders functie over neemt.
+
+
+Top: Werkt hard en bereidt om extra taken op je te nemen. Hielp veel mee als iemand een vraag had en reageerde snel.
+
+David
+Tip: Minder uitstellen, vaak als we wat vroegen zei je ik doe het zo en dan was het de volgende les nog niet gedaan, maar naarmate het einde in zicht kwam ging het wel sneller.
+
+Top: Functies goed uitgewerkt.
+
+Mezelf
+Tip:
+Ik had misschien eerder kunnen vragen of ik nog ergens mee kon helpen, in plaats van afwachten. 
+
+Top:
+Ik heb mijn functie op tijd afgekregen en ben blij met het eindresultaat.
+
 ## Professioneel en georganiseerd ontwerpen
 We hebben niet echt een projectplanning gemaakt, maar dat was achteraf wel handig geweest. Want naast de verdeelde functies waren nog een aantal overige pagina's die we beter hadden kunnen verdelen. En we hadden beter de wiki en het proces bij moeten houden, maar dat hebben we niet goed genoeg gedaan.
 
@@ -71,3 +95,6 @@ We hebben niet echt een projectplanning gemaakt, maar dat was achteraf wel handi
 Wij hebben dankzij onze schermen in figma redelijk consistent kunnen ontwerpen. Daardoor was de achtergrond kleur hetzelfde, net als uiteraard de header en footer en tekstkleur. Ook hebben we een wiki opgesteld met de richtlijnen van het coderen. Belangrijkste dingen daarvan waren het gebruik maken van camelCase en ;. Ik heb geprobeerd goede altteksten te schrijven. 
 
 De volgende keer met zo'n project wil ik beter letten op de WCAG-richtlijnen.
+
+## Conclusie
+In de loop van het project vond ik de samenwerking steeds beter gaan. En eigenlijk hadden we daar in het begin beter op moeten evalueren en beter bespreken, want dan hadden we het vanaf begin af aan al beter kunnen doen.
