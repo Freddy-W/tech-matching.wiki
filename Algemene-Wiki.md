@@ -1,5 +1,3 @@
-## 1. Oriënteren en Begrijpen
-
 In de eerste fase van het project hebben we 3 ideeën bedacht, namelijk:
 
 1. Een carpool-app waar mensen die naar een concert een lift nodig hebben met andere mensen kunnen matchen om samen naar dat concert te gaan. Hiervoor wordt op basis van interesses, leeftijd en data van bestemming gematcht zodat ze samen naar hun bestemming kunnen. Om alle concerten/theatervoorstellingen te krijgen gebruiken we een API om uit een database de gevraagde info te krijgen. Gebruikers geven dus hun leeftijd & concert op, op basis hiervan worden ze gematched & kunnen ze bevestigen of annuleren om met de 4 andere personen mee te gaan.
