@@ -13,7 +13,8 @@ Voor dit project hebben wij een webpagina gemaakt waarop je samen met andere con
 Op het begin van ons proces moesten wij een idee bedenken waarop we onze website gingen baseren. Hier kwamen de 3 volgende ideeën uit:
 1. Een carpool app voor concerten
 2. Een stedentrip app, waar je een route uitgestippeld krijgt op basis van de aangegeven eisen. (musea, concerten etc)
-3. 
+3. Een fotografie app, waar mensen op basis van hun type fotografie (carspotting, natuurfoto's) kunnen afspreken & afspreken om samen foto's te maken.
+
 Uiteindelijk hebben we voor het eerste idee gekozen. Deze sprak ons het meeste aan en hadden we al een goed idee wat voor API we ervoor konden gebruiken.
 
 Vervolgens hebben we gekeken naar gebruikersbelangen. Hierbij hebben we 2 persona's gemaakt: de bestuurder & de passagiers. Hier kwam voornamelijk uit dat de passagiers zo makkelijk mogelijk hun concert & een auto willen vinden om mee te gaan. Dit kan bijvoorbeeld door middel van logische filters & een duidelijke & intuïtieve UI. Ook moeten ze alle listings goed kunnen vergelijken zodat ze de meest voordelige kunnen kiezen. De bestuurders willen zo makkelijk mogelijk hun listing toevoegen aan de app, en duidelijk zien wie meegaat, en waar ze dan heen moeten om hun op te halen. We hebben ook nog Job Stories gemaakt, deze staan in de algemene wiki.
@@ -64,13 +65,31 @@ Om ervoor te zorgen dat de username linksboven op elke pagina te zien is, een kl
 <img width="575" height="298" alt="image" src="https://github.com/user-attachments/assets/6e24c42a-da31-47cd-997e-2c37f849fd20" />
 
 ## 4. Evalueren
-Tijdens mijn project heb ik het product best wel vaak getest bij anderen, en bij mezelf in de ogen van onze doelgroep (bestuurder & passagier).
-Ik heb functies op andere manieren getest zoals: 
-* Via andere wegen naar je account komen (listing, account knop & footer)
-* Allebei de persona's flows afleggen (auto aanmaken en joinen, reviews aanmaken)
+. Evalueren (verbeterde versie)
 
+Tijdens het project heb ik constant geëvalueerd en vergeleken of het product voldeed aan de gestelde randvoorwaarden en gebruikersbehoeften.
+
+### voldoet het prototype aan de randvoorwaarden?
+
+Het prototype voldoet aan de belangrijkste randvoorwaarden die we vooraf hadden opgesteld. Gebruikers kunnen:
+
+* Een account aanmaken en inloggen
+* Listings (ritten) aanmaken en joinen
+* Reviews plaatsen en bekijken
+* Navigeren tussen concerten, listings en profielen
+
+Daarnaast sluit het product ook goed aan op de behoeften van onze persona’s:
+
+* Passagiers kunnen eenvoudig een concert selecteren en beschikbare ritten bekijken en vergelijken
+* Bestuurders kunnen relatief eenvoudig een rit aanmaken en zien wie er meegaat
+
+
+Daarnaast heb ik ook de app vaak zelf getest, in het proces en aan het einde van het proces. 
+Ik heb alsof ik een van de persona's getest, hierdoor kon ik goed zien wat er nog toegevoegd en verbeterd moest worden. Hierdoor ben ik op functies zoals reviews gekomen.
+Ik heb ook informeel bij vrienden en familie getest om te kijken hoe mensen zonder enige ervaring binnen onze app de app intuïtief zouden gebruiken.
 Dit heeft mij enorm geholpen met de functies uitbreiden & verbeteren.
 
+Als volgende iteratie zou ik denk ik sowieso beginnen bij profielfoto's toevoegen. Deze wilde ik toevoegen, maar was ik helaas niet aan toegekomen. Ik zou ook kijken wat voor meer filters we kunnen toevoegen om het nog specifieker te maken waarvoor je zoekt. Ook zou ik een iets meer aandacht aan de branding en stijl van de app geven, want ik vind hem nu nog best wel kaal op sommige plekken. Het is heel functioneel. UX verbeteringen zoals feedback als je op een knop klikt, of iets aanmaakt zoals een listing zou ook mooi zijn.
 
 ## 5. Samen ontwerpen
 
