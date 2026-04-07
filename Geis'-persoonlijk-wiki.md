@@ -65,7 +65,6 @@ Om ervoor te zorgen dat de username linksboven op elke pagina te zien is, een kl
 <img width="575" height="298" alt="image" src="https://github.com/user-attachments/assets/6e24c42a-da31-47cd-997e-2c37f849fd20" />
 
 ## 4. Evalueren
-. Evalueren (verbeterde versie)
 
 Tijdens het project heb ik constant geëvalueerd en vergeleken of het product voldeed aan de gestelde randvoorwaarden en gebruikersbehoeften.
 
