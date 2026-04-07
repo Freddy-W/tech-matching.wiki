@@ -118,7 +118,9 @@ Tip: Beter communiceren of je hulp nodig hebt, of aangeven dat iemand een functi
 Top: Ik probeerde meer initiatief te tonen tijdens het project.
 
 ## 6. Professioneel en georganiseerd ontwerpen
-Ik denk dat dit voor ons nog een aandachtspuntje is. Ik heb geprobeerd om dingen met GitHub Issues aan te geven wat er nog moet gebeuren/wat er fout gaat, en in elke Pull Request aangegeven wat er is verandered
+Ik denk dat dit voor ons nog een aandachtspuntje is. Ik heb geprobeerd om dingen met GitHub Issues aan te geven wat er nog moet gebeuren/wat er fout gaat, en in elke Pull Request aangegeven wat er is veranderd, maar hier was uiteindelijk niet super veel mee gedaan.
+We werkte wel allemaal in een losse branche, dus dat was wel fijn. Dan liep je elkaar niet zo erg in de weg tijdens de pulls.
+<img width="1260" height="385" alt="image" src="https://github.com/user-attachments/assets/431a11a2-9399-46b5-9e07-ed3a15994882" />
 
 
 ## 7. Vakkundig en onderzoekend ontwerpen
@@ -126,6 +128,8 @@ Ik denk dat dit voor ons nog een aandachtspuntje is. Ik heb geprobeerd om dingen
 Toen we bezig waren met het maken van de web-app hebben we vooral rekening gehouden met technieken zoals:
 * CamelCase
 * Een consistente structuur
+* security (wachtwoorden encrypten)
+* WCAG-richtlijnen (tot hoeverre dat kon)
 
 We hebben ook rekening gehouden met:
 * Gebruiksvriendelijkheid
