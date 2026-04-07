@@ -63,3 +63,11 @@ De gebruikers die geen auto hebben kunnen gemakkelijk een concert selecteren en 
 Dit onderdeel vond ik minder goed gaan. We waren bijna elke les niet compleet en konden daardoor minder goed met elkaar wat en hoe we het gingen doen. Wel reageerden degene die er niet waren op de vragen van anderen en zeiden meestal vantevoren dat ze er niet zouden zijn. Aangezien je soms moest wachten voordat je verder kon met je eigen functie is dat wel vervelend. Ik deed zelf het filteren en dat kon ik pas goed laten werken als de API gekoppeld was en de lijst er was.
 
 Daarnaast werd er aan het begin niet goed genoeg rekening gehouden met dat als je iets aanpast, het kan dat een andere functie niet werkt. Dat is denk ik bij iedereen wel eens gebeurd en ook door iedereen gedaan. Dichter naar het einde ging het wel beter gelukkig, en werd er vaak gezegd als ze iets gemercht hadden en gevraagd of het nog werkte. Dat vond ik wel erg fijn en hadden we eigenlijk al eerder moeten doen.
+
+## Professioneel en georganiseerd ontwerpen
+We hebben niet echt een projectplanning gemaakt, maar dat was achteraf wel handig geweest. Want naast de verdeelde functies waren nog een aantal overige pagina's die we beter hadden kunnen verdelen. En we hadden beter de wiki en het proces bij moeten houden, maar dat hebben we niet goed genoeg gedaan.
+
+## Onderzoekend en vakkundig ontwerpen
+Wij hebben dankzij onze schermen in figma redelijk consistent kunnen ontwerpen. Daardoor was de achtergrond kleur hetzelfde, net als uiteraard de header en footer en tekstkleur. Ook hebben we een wiki opgesteld met de richtlijnen van het coderen. Belangrijkste dingen daarvan waren het gebruik maken van camelCase en ;. Ik heb geprobeerd goede altteksten te schrijven. 
+
+De volgende keer met zo'n project wil ik beter letten op de WCAG-richtlijnen.
