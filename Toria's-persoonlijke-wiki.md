@@ -29,3 +29,16 @@ Dankzij deze schermen konden we goed verder met het programmeren van onze websit
 ## Prototypen & uitwerken
 Nadat we de schermen gemaakt hebben ben ik verder gegaan met het coderen. Ik deed met name het filtergedeelte. Dus het filteren van de concerten op de homepagina en het filteren van de buddy's, waarbij je mee kan rijden.
 
+Hier is wat javascript van het filteren op de buddypagina:
+<img width="505" height="482" alt="image" src="https://github.com/user-attachments/assets/cf545ba9-cbcc-4c9b-bcf0-7bf57fb0eebe" />
+Met deze eventlisteners en functies kan je het menu open en dicht doen. Dat werkt ook zo op de homepagina. Dus als je op de filterbutton klikt dan gaat het menu open. En als je dan op de annuleerbutton drukt, sluit je het menu zonder filters toe te passen. En als je op de zoek button drukt passen de filters wel toe. 
+
+<img width="813" height="650" alt="image" src="https://github.com/user-attachments/assets/c74a45c9-1260-489d-a9d6-909ad7f4b0ee" />
+Hier pas ik de filters toe. Daarbij heb ik gebruik gemaakt van een aantal websites, die heb ik er in Visual Studio Code bijgezet. En de codepen met de oefenopdracht van list.js. 
+
+!search || search.length < 2 || artist.includes(search); zorgt ervoor dat het leeg mag zijn, minder dan twee letters mag hebben, of de volledige naam mag zijn. Voor de plaats geld hetzelfde.
+
+geselecteerd.length === 0 || geselecteerd.includes(genre); Als er niks geselecteerd is dan mag alles, anders telt alleen het geselecteerde.
+
+<img width="869" height="180" alt="image" src="https://github.com/user-attachments/assets/87b2cc59-0a4f-4173-baa7-4fe11026c78c" />
+Deze functie zorgt ervoor dat als er niks over blijft na het filteren je dat te zien krijgt. 
