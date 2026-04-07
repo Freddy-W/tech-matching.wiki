@@ -42,3 +42,6 @@ geselecteerd.length === 0 || geselecteerd.includes(genre); Als er niks geselecte
 
 <img width="869" height="180" alt="image" src="https://github.com/user-attachments/assets/87b2cc59-0a4f-4173-baa7-4fe11026c78c" />
 Deze functie zorgt ervoor dat als er niks over blijft na het filteren je dat te zien krijgt. 
+
+<img width="499" height="581" alt="image" src="https://github.com/user-attachments/assets/636d63b3-bae6-4981-bb37-a4c5f1922fb4" />
+Voor het filteren op de buddy pagina werkte het vrijwel hetzelfde. Je filtert nog steeds op plaats en op brandstof. En op naam van de gebruiker.
