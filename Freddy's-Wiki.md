@@ -6,31 +6,31 @@ _P.S. Deze wiki is geschreven met een constant crashende laptop, dus het verhaal
 ## Oriënteren & Begrijpen
 Het begin van ons project ging naar mijn mening niet lekker, dus het duurde even om op een idee te komen waar iedereen het mee eens was.
 We hebben eerst een lijst gemaakt met 20 ideeën.
-> > 1. Werk
-> > 2. Foto's
-> > 3. Favoriet Automerk
-> > 4. Bomen
-> > 5. Hulp
-> > 6. Carpooling
-> > 7. Steden
-> > 8. Fysieke Media
-> > 9. Game Devs + Artists
-> > 10. Eerste keer activiteit proberen
-> > 11. Portfolio
-> > 12. DnD
-> > 13. Huis
-> > 14. Sport
-> > 15. Tekenen
-> > 16. Code Projecten
-> > 17. Dieren
-> > 18. Vakanties
-> > 19. Oppas
-> > 20. DIY tools lenen
+> 1. Werk
+> 2. Foto's
+> 3. Favoriet Automerk
+> 4. Bomen
+> 5. Hulp
+> 6. Carpooling
+> 7. Steden
+> 8. Fysieke Media
+> 9. Game Devs + Artists
+> 10. Eerste keer activiteit proberen
+> 11. Portfolio
+> 12. DnD
+> 13. Huis
+> 14. Sport
+> 15. Tekenen
+> 16. Code Projecten
+> 17. Dieren
+> 18. Vakanties
+> 19. Oppas
+> 20. DIY tools lenen
 
 Hieruit hebben we 3 ideeën gepakt waar we uit wilden kiezen.
-> > 1. Een stedentrip app, waar je een route uitgestippeld krijgt op basis van de aangegeven eisen. (musea, concerten etc)
-> > 2. Een carpool app voor concerten
-> > 3. Een app waar fotografen met elkaar matchen op basis van stijlen die ze interessant vinden/ meer over willen leren
+> 1. Een stedentrip app, waar je een route uitgestippeld krijgt op basis van de aangegeven eisen. (musea, concerten etc)
+> 2. Een carpool app voor concerten
+> 3. Een app waar fotografen met elkaar matchen op basis van stijlen die ze interessant vinden/ meer over willen leren
 
 We probeerden eerst het eerste idee uit te werken, maar het bleek dat de gekozen API daarvoor moeilijk te gebruiken was. Helaas.
 Toen zijn we overgestapt naar idee twee. We hadden een API gekozen, maar we kwamen erachter dat deze niet door studenten gebruikt mocht worden, dus uiteindelijk hebben we de Ticketmaster API gebruikt.
@@ -48,14 +48,14 @@ Toen ik een logo had waar de rest van het team het mee eens was, dus daarmee heb
 ## Prototypen & uitwerken
 Hier ging het ook niet gelijk soepel. We hadden afgesproken dat iedereen zijn html (ejs) pagina's klaar zou zetten, zodat we daar mee bezig konden. Dit duurde even. Hierna was ik een les ziek en toen ik terug kwam was mijn functie af. Miscommunnicatie.
 Ik ging bezig met de favorieten functie. Dit ging een beetje als volgt.
-* Zoek oplossingen
-* Zoek tutorials
-* Kijk wat anderen doen
-* Probeer de functie werkend te maken
-* Vraag om hulp
-* Kijk in de code van de rest hoe zij het doen
-* Werkt niet
-* Herhaal de rij
+> * Zoek oplossingen
+> * Zoek tutorials
+> * Kijk wat anderen doen
+> * Probeer de functie werkend te maken
+> * Vraag om hulp
+> * Kijk in de code van de rest hoe zij het doen
+> * Werkt niet
+> * Herhaal de rij
 
 Uiteindelijk kon ik de favorieten opslaan, dus toen moest ik ze nog op het profiel laten zien.
 Dat is soort van gelukt, maar ik had niet genoeg tijd om uit te zoeken hoe ik er links van maak, sinds de code die gebruikt wordt voor de pagina's met gekozen concerten alle informatie meegeeft om de pagina in te vullen.
@@ -63,15 +63,15 @@ Dat is soort van gelukt, maar ik had niet genoeg tijd om uit te zoeken hoe ik er
 ## Evalueren
 Het prototype voldoet aan de belangrijkste randvoorwaarden die we vooraf hadden opgesteld. Gebruikers kunnen:
 
-> > * Een account aanmaken en inloggen
-> > * Listings (ritten) aanmaken en joinen
-> > * Reviews plaatsen en bekijken
-> > * Navigeren tussen concerten, listings en profielen
+> * Een account aanmaken en inloggen
+> * Listings (ritten) aanmaken en joinen
+> * Reviews plaatsen en bekijken
+> * Navigeren tussen concerten, listings en profielen
 
 Daarnaast sluit het product ook goed aan op de behoeften van onze persona’s:
 
-> > * Passagiers kunnen eenvoudig een concert selecteren en beschikbare ritten bekijken en vergelijken
-> > * Bestuurders kunnen relatief eenvoudig een rit aanmaken en zien wie er meegaat
+> * Passagiers kunnen eenvoudig een concert selecteren en beschikbare ritten bekijken en vergelijken
+> * Bestuurders kunnen relatief eenvoudig een rit aanmaken en zien wie er meegaat
 
 ## Samen ontwerpen
 Dit is niet echt gebeurd. De communnicatie was bagger. De meeste lessen was ik alleen met Toria aanwezig, waarin we niet veel voor elkaar konden krijgen, omdat onze functies afhingen van functies die door de afwezige helft van ons team gekozen waren. De takenverdeling viel uit elkaar, dus het was even chaos.
@@ -100,23 +100,23 @@ Georganiseerd was het niet echt. Pas in de laatste 2 weken was er sprake van org
 ## Vakkundig en onderzoekend ontwerpen
 Toen we bezig waren met het maken van de web-app hebben we vooral rekening gehouden met technieken zoals:
 
-> > * CamelCase
-> > * Een consistente structuur
+> * CamelCase
+> * Een consistente structuur
 
 We hebben ook rekening gehouden met:
 
-> > * Gebruiksvriendelijkheid
-> > * Visuele hiërarchie
-> > * Een duidelijke structuur
+> * Gebruiksvriendelijkheid
+> * Visuele hiërarchie
+> * Een duidelijke structuur
 
 Bij het ontwerpen van het logo heb ik geprobeerd om een fatsoenlijk proces te laten zien van ideation tot eindproduct.
 
 ## Conclusie
 Ik heb me ontwikkeld in:
-> > * Het gebruik van MongoDB
-> > * Het aanroepen van een API
-> > * Het gebruiken van de terminal en de localhost voor debugs
-> > * Coderen in een team
-> > * Frontend laten communiceren met backend
+> * Het gebruik van MongoDB
+> * Het aanroepen van een API
+> * Het gebruiken van de terminal en de localhost voor debugs
+> * Coderen in een team
+> * Frontend laten communiceren met backend
 
 Ik denk dat ik nu ook zelf een niet statische website zou kunnen maken.
